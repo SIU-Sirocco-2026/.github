@@ -8,9 +8,9 @@
   <img src="https://img.shields.io/badge/Architecture-1_Core_%2B_2_Apps-0B556B?style=flat-square" alt="Architecture 1 Core + 2 Apps" />
   <a href="https://schoolops.salgo.io.vn"><img src="https://img.shields.io/badge/Live_Demo-SchoolOps-6A142D?style=flat-square" alt="Live Demo SchoolOps" /></a>
   <a href="https://ecotrack.salgo.io.vn"><img src="https://img.shields.io/badge/Live_Demo-Eco--Track-116D4A?style=flat-square" alt="Live Demo Eco-Track" /></a>
-  <img src="https://img.shields.io/badge/Sirocco_Core-v0.2.1-0E7490?style=flat-square" alt="Sirocco Core v0.2.1" />
-  <img src="https://img.shields.io/badge/SchoolOps-v0.2.0-6A142D?style=flat-square" alt="SchoolOps v0.2.0" />
-  <a href="https://github.com/SIU-Sirocco-2025/Eco-Track/releases/tag/v2.0.0"><img src="https://img.shields.io/badge/Eco--Track-v2.0.0-116D4A?style=flat-square" alt="Eco-Track v2.0.0" /></a>
+  <img src="https://img.shields.io/badge/Sirocco_Core-v0.2.2-0E7490?style=flat-square" alt="Sirocco Core v0.2.2" />
+  <img src="https://img.shields.io/badge/SchoolOps-v0.2.1-6A142D?style=flat-square" alt="SchoolOps v0.2.1" />
+  <a href="https://github.com/SIU-Sirocco-2025/Eco-Track/releases/tag/v2.0.1"><img src="https://img.shields.io/badge/Eco--Track-v2.0.1-116D4A?style=flat-square" alt="Eco-Track v2.0.1" /></a>
   <img src="https://img.shields.io/badge/License-Apache--2.0_%26_GPL--3.0-1F6FEB?style=flat-square" alt="License" />
 </p>
 
@@ -36,9 +36,9 @@ Mỗi ứng dụng sở hữu kho mã nguồn, giao diện và cơ sở dữ li�
 
 | Dự án | Vai trò trong hệ sinh thái | Bản chạy thực tế (VPS) | Bản phát hành | Trạng thái kho |
 | --- | --- | --- | --- | --- |
-| **Sirocco Core** | Nền tảng headless cung cấp SSO OIDC, Gateway phân quyền, Flowable BPMN, bản ghi cấu trúc và lưu trữ tệp kiểm dịch ClamAV. | [SSO OIDC Realm `sirocco`](https://auth.salgo.io.vn/realms/sirocco/.well-known/openid-configuration) | `v0.2.1` · Apache-2.0 | Lưu trữ nội bộ (`private`) trước khi công bố |
-| **Sirocco SchoolOps** | Ứng dụng vận hành cơ sở vật chất trường học (G01), hồ sơ an toàn hạn chế theo ACL (G03) và danh mục 67 phòng SIU đối chiếu (130 bản ghi phòng gồm lưu trữ/demo) · 536 thiết bị mô phỏng. | [schoolops.salgo.io.vn](https://schoolops.salgo.io.vn) | `v0.2.0` · Apache-2.0 | Lưu trữ nội bộ (`private`) trước khi công bố |
-| [**Eco-Track**](https://github.com/SIU-Sirocco-2025/Eco-Track) | Hệ thống quan trắc &amp; dự báo chất lượng không khí TP.HCM (OpenAQ v3, LSTM 24h, NGSI-LD), tích hợp xác minh số đo PM2.5 (`review-v2`) qua Core. | [ecotrack.salgo.io.vn](https://ecotrack.salgo.io.vn) · [Review](https://ecotrack.salgo.io.vn/sirocco/review) · [API Docs](https://ecotrack.salgo.io.vn/api/docs) | [`v2.0.0`](https://github.com/SIU-Sirocco-2025/Eco-Track/releases/tag/v2.0.0) · GPL-3.0 | **Công khai** (`SIU-Sirocco-2025/Eco-Track`) |
+| **Sirocco Core** | Nền tảng headless cung cấp SSO OIDC, Gateway phân quyền, Flowable BPMN, bản ghi cấu trúc và lưu trữ tệp kiểm dịch ClamAV. | [SSO OIDC Realm `sirocco`](https://auth.salgo.io.vn/realms/sirocco/.well-known/openid-configuration) | `v0.2.2` · Apache-2.0 | Lưu trữ nội bộ (`private`) trước khi công bố |
+| **Sirocco SchoolOps** | Ứng dụng vận hành cơ sở vật chất trường học (G01), hồ sơ an toàn hạn chế theo ACL (G03) và danh mục 67 phòng SIU đối chiếu (130 bản ghi phòng gồm lưu trữ/demo) · 536 thiết bị mô phỏng. | [schoolops.salgo.io.vn](https://schoolops.salgo.io.vn) | `v0.2.1` · Apache-2.0 | Lưu trữ nội bộ (`private`) trước khi công bố |
+| [**Eco-Track**](https://github.com/SIU-Sirocco-2025/Eco-Track) | Hệ thống quan trắc &amp; dự báo chất lượng không khí TP.HCM (OpenAQ v3, LSTM 24h, NGSI-LD), tích hợp xác minh số đo PM2.5 (`review-v2`) qua Core. | [ecotrack.salgo.io.vn](https://ecotrack.salgo.io.vn) · [Review](https://ecotrack.salgo.io.vn/sirocco/review) · [API Docs](https://ecotrack.salgo.io.vn/api/docs) | [`v2.0.1`](https://github.com/SIU-Sirocco-2025/Eco-Track/releases/tag/v2.0.1) · GPL-3.0 | **Công khai** (`SIU-Sirocco-2025/Eco-Track`) |
 
 ## Bốn trụ cột kiến trúc
 
