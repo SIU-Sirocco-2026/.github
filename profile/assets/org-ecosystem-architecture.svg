@@ -1132,8 +1132,8 @@ opened. The complete license is preserved in
         <text x="137" y="276" class="t-frontend" font-size="7" text-anchor="middle">G01 / G03</text>
         </g>
 
-        <g id="node-so_api" data-node-id="so_api" data-node-label="SchoolOps API &amp; DB" tabindex="0" role="button" aria-label="Focus SchoolOps API &amp; DB, Express · PostgreSQL riêng, Kho sirocco-schoolops" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Express · PostgreSQL riêng" data-node-tag="v0.2.0" data-node-context="Kho sirocco-schoolops">
-          <title>SchoolOps API &amp; DB · Express · PostgreSQL riêng · Kho sirocco-schoolops · v0.2.0</title>
+        <g id="node-so_api" data-node-id="so_api" data-node-label="SchoolOps API &amp; DB" tabindex="0" role="button" aria-label="Focus SchoolOps API &amp; DB, Express · PostgreSQL riêng, Kho sirocco-schoolops" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Express · PostgreSQL riêng" data-node-tag="v0.2.1" data-node-context="Kho sirocco-schoolops">
+          <title>SchoolOps API &amp; DB · Express · PostgreSQL riêng · Kho sirocco-schoolops · v0.2.1</title>
           <rect x="332" y="216" width="194" height="68" rx="8" class="c-mask"/>
           <rect x="332" y="216" width="194" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(338 222) scale(0.6875)">
@@ -1141,7 +1141,7 @@ opened. The complete license is preserved in
           </g>
           <text data-node-label="" x="429" y="248" class="t-primary" font-size="13.5" font-weight="600" text-anchor="middle">SchoolOps API &amp; DB</text>
         <text x="429" y="264" class="t-muted" font-size="9" text-anchor="middle">Express · PostgreSQL riêng</text>
-        <text x="429" y="276" class="t-backend" font-size="7" text-anchor="middle">v0.2.0</text>
+        <text x="429" y="276" class="t-backend" font-size="7" text-anchor="middle">v0.2.1</text>
         </g>
 
         <g id="node-eco_web" data-node-id="eco_web" data-node-label="Eco-Track Web &amp; AQI" tabindex="0" role="button" aria-label="Focus Eco-Track Web &amp; AQI, Express · Pug · Leaflet, Kho Eco-Track" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="Express · Pug · Leaflet" data-node-tag="NGSI-LD" data-node-context="Kho Eco-Track">
@@ -1159,8 +1159,8 @@ opened. The complete license is preserved in
         <text x="137" y="420" class="t-frontend" font-size="7" text-anchor="middle">NGSI-LD</text>
         </g>
 
-        <g id="node-eco_api" data-node-id="eco_api" data-node-label="Eco-Track LSTM &amp; Mongo" tabindex="0" role="button" aria-label="Focus Eco-Track LSTM &amp; Mongo, Python LSTM · Mongo riêng, Kho Eco-Track" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Python LSTM · Mongo riêng" data-node-tag="v2.0.0" data-node-context="Kho Eco-Track">
-          <title>Eco-Track LSTM &amp; Mongo · Python LSTM · Mongo riêng · Kho Eco-Track · v2.0.0</title>
+        <g id="node-eco_api" data-node-id="eco_api" data-node-label="Eco-Track LSTM &amp; Mongo" tabindex="0" role="button" aria-label="Focus Eco-Track LSTM &amp; Mongo, Python LSTM · Mongo riêng, Kho Eco-Track" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Python LSTM · Mongo riêng" data-node-tag="v2.0.1" data-node-context="Kho Eco-Track">
+          <title>Eco-Track LSTM &amp; Mongo · Python LSTM · Mongo riêng · Kho Eco-Track · v2.0.1</title>
           <rect x="332" y="360" width="194" height="68" rx="8" class="c-mask"/>
           <rect x="332" y="360" width="194" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(338 366) scale(0.6875)">
@@ -1168,7 +1168,7 @@ opened. The complete license is preserved in
           </g>
           <text data-node-label="" x="429" y="392" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Eco-Track LSTM &amp; Mongo</text>
         <text x="429" y="408" class="t-muted" font-size="9" text-anchor="middle">Python LSTM · Mongo riêng</text>
-        <text x="429" y="420" class="t-backend" font-size="7" text-anchor="middle">v2.0.0</text>
+        <text x="429" y="420" class="t-backend" font-size="7" text-anchor="middle">v2.0.1</text>
         </g>
 
         <g id="node-keycloak" data-node-id="keycloak" data-node-label="Keycloak Identity" tabindex="0" role="button" aria-label="Focus Keycloak Identity, OIDC PKCE · Client Roles, Kho sirocco-core (Headless)" aria-pressed="false" data-node-kind="security" data-node-sublabel="OIDC PKCE · Client Roles" data-node-tag="SSO" data-node-context="Kho sirocco-core (Headless)">
@@ -1196,8 +1196,8 @@ opened. The complete license is preserved in
         <text x="721" y="276" class="t-backend" font-size="7" text-anchor="middle">HTTP Boundary</text>
         </g>
 
-        <g id="node-core_api" data-node-id="core_api" data-node-label="Sirocco Core API" tabindex="0" role="button" aria-label="Focus Sirocco Core API, Node 22 · TypeScript · Journal, Kho sirocco-core (Headless)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Node 22 · TypeScript · Journal" data-node-tag="v0.2.1" data-node-context="Kho sirocco-core (Headless)">
-          <title>Sirocco Core API · Node 22 · TypeScript · Journal · Kho sirocco-core (Headless) · v0.2.1</title>
+        <g id="node-core_api" data-node-id="core_api" data-node-label="Sirocco Core API" tabindex="0" role="button" aria-label="Focus Sirocco Core API, Node 22 · TypeScript · Journal, Kho sirocco-core (Headless)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Node 22 · TypeScript · Journal" data-node-tag="v0.2.2" data-node-context="Kho sirocco-core (Headless)">
+          <title>Sirocco Core API · Node 22 · TypeScript · Journal · Kho sirocco-core (Headless) · v0.2.2</title>
           <rect x="916" y="216" width="194" height="68" rx="8" class="c-mask"/>
           <rect x="916" y="216" width="194" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 8; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(922 222) scale(0.6875)">
@@ -1205,7 +1205,7 @@ opened. The complete license is preserved in
           </g>
           <text data-node-label="" x="1013" y="248" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Sirocco Core API</text>
         <text x="1013" y="264" class="t-muted" font-size="9" text-anchor="middle">Node 22 · TypeScript · Journal</text>
-        <text x="1013" y="276" class="t-backend" font-size="7" text-anchor="middle">v0.2.1</text>
+        <text x="1013" y="276" class="t-backend" font-size="7" text-anchor="middle">v0.2.2</text>
         </g>
 
         <g id="node-flowable" data-node-id="flowable" data-node-label="Flowable &amp; PostgreSQL" tabindex="0" role="button" aria-label="Focus Flowable &amp; PostgreSQL, BPMN bất biến · Bản ghi, Kho sirocco-core (Headless)" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="BPMN bất biến · Bản ghi" data-node-context="Kho sirocco-core (Headless)">
