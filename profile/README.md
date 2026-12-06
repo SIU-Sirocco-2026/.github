@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SIU-Sirocco-2026/.github/main/profile/assets/org-banner.png" alt="SIU Sirocco Banner" width="100%" />
+<img src="https://raw.githubusercontent.com/SIU-Sirocco-2026/.github/main/profile/assets/org-banner.png?v=0.2.4" alt="SIU Sirocco Banner" width="100%" />
 
 <h3>Đội sinh viên Trường Đại học Quốc tế Sài Gòn (SIU) phát triển nền tảng headless Sirocco Core và hệ sinh thái ứng dụng nghiệp vụ tích hợp qua HTTP.</h3>
 
